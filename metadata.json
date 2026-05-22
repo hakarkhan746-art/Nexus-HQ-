@@ -1,0 +1,6 @@
+{
+  "name": "Nexus HQ",
+  "description": "एक आधुनिक सोशल मीडिया ऐप स्टोरीज, रील्स और रियल-टाइम मैसेजिंग के साथ (A modern social hub with stories, reels, profiles, and live messaging)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
